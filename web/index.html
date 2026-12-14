@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';font-src 'self';img-src data:">
+<title>Sổ chi tiêu</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-an-uong" viewBox="0 0 24 24"><path d="M3 11h18a9 9 0 0 1-5 8H8a9 9 0 0 1-5-8ZM9 7c-1-1.500 1-2 0-4M14 7c-1-1.500 1-2 0-4"/></symbol>
+ <symbol id="i-di-lai" viewBox="0 0 24 24"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M9 17h6c0-4 1-6 3-6l-2-6h-3M3 12h7l2 3"/></symbol>
+ <symbol id="i-nha-cua" viewBox="0 0 24 24"><path d="m3 11 9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/></symbol>
+ <symbol id="i-mua-sam" viewBox="0 0 24 24"><path d="M5 8h14l1 12H4L5 8ZM9 10V7a3 3 0 0 1 6 0v3"/></symbol>
+ <symbol id="i-giai-tri" viewBox="0 0 24 24"><path d="M7 7h10a5 5 0 0 1 4.500 7l-1 3a2.300 2.300 0 0 1-4 .6L15 15H9l-1.500 2.600a2.300 2.300 0 0 1-4-.6l-1-3A5 5 0 0 1 7 7ZM8 9.500v3M6.500 11h3M16 11h.1"/></symbol>
+ <symbol id="i-suc-khoe" viewBox="0 0 24 24"><path d="M12 20S4 15 4 9a4.200 4.200 0 0 1 8-2 4.200 4.200 0 0 1 8 2c0 6-8 11-8 11ZM7 11h3l1-2 2 4 1-2h3"/></symbol>
+ <symbol id="i-khac" viewBox="0 0 24 24"><path d="M12 12c-3 0-5 2.500-5 5s2.500 3 5 3 5-.5 5-3-2-5-5-5Z"/><ellipse cx="5" cy="11" rx="1.500" ry="2"/><ellipse cx="9.500" cy="6.500" rx="1.500" ry="2.200"/><ellipse cx="14.500" cy="6.500" rx="1.500" ry="2.200"/><ellipse cx="19" cy="11" rx="1.500" ry="2"/></symbol>
+ <symbol id="i-rieng" viewBox="0 0 24 24"><path d="M4 4h8l8 8-8 8-8-8V4ZM8.500 8.500h.1"/></symbol>
+ <symbol id="i-thu" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></symbol>
+ <symbol id="i-nha" viewBox="0 0 24 24"><path d="m3 11 9-8 9 8M5 10v10h5v-5h4v5h5V10"/></symbol>
+ <symbol id="i-ds" viewBox="0 0 24 24"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2V3ZM9 8h6M9 12h6"/></symbol>
+ <symbol id="i-ke" viewBox="0 0 24 24"><path d="M5 20v-7M12 20V4M19 20v-11"/></symbol>
+ <symbol id="i-cai" viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></symbol>
+ <symbol id="i-cong" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+ <symbol id="i-trai" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+ <symbol id="i-phai" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+ <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+</svg>
+
+<main>
+ <section class="trang" id="t-nha" aria-label="Trang chủ">
+  <header class="dau">
+   <div class="thang"></div>
+   <p class="mo" id="tong-ten">Tháng này đã chi</p>
+   <p id="so-tong">0đ</p>
+   <p class="mo" id="so-sanh"></p>
+   <div id="meo-khung"><!--MEO--></div>
+   <button id="loi-meo" type="button"></button>
+   <!--CHAY-->
+  </header>
+  <div class="than">
+   <div id="thu-du"></div>
+   <div class="tua"><h2>Vừa ghi</h2><button class="chu" id="xem-het">Xem hết</button></div>
+   <div id="vua-ghi"></div>
+   <div id="top-khung"><div class="tua"><h2>Tiền đi đâu</h2><button class="chu" id="xem-ke">Thống kê</button></div><div id="top"></div></div>
+  </div>
+ </section>
+
+ <section class="trang" id="t-khoan" aria-label="Các khoản" inert>
+  <header class="dau">
+   <div class="thang"></div>
+   <div id="loc-nhom" class="cuon" role="group" aria-label="Lọc theo nhóm"></div>
+   <!--CHAY-->
+  </header>
+  <div class="than">
+   <input id="o-tim" type="search" GO aria-label="Tìm trong tháng" placeholder="Tìm trong tháng">
+   <button id="bo-ngay" class="vien" hidden></button>
+   <div id="ds"></div>
+  </div>
+ </section>
+
+ <section class="trang" id="t-ke" aria-label="Thống kê" inert>
+  <header class="dau">
+   <div class="thang"></div>
+   <div id="cot" role="group" aria-label="Tổng chi 6 tháng"></div>
+   <!--CHAY-->
+  </header>
+  <div class="than">
+   <div class="the" id="lich-khung"><h2>Chi theo ngày</h2><div id="lich"></div></div>
+   <div class="tua"><h2>Theo nhóm</h2></div>
+   <div id="nhom-ds"></div>
+  </div>
+ </section>
+
+ <section class="trang" id="t-cai" aria-label="Cài đặt" inert>
+  <header class="dau"><h1>Cài đặt</h1><p class="mo">Dữ liệu chỉ nằm trong điện thoại này</p><!--CHAY--></header>
+  <div class="than">
+   <div class="the hang-nut">
+    <button id="mo-muc"><b>Mức chi và nhóm</b><small id="ta-muc"></small></button>
+   </div>
+   <div class="the hang-nut">
+    <button id="sao-luu"><b>Sao lưu ra file</b><small id="ta-sao"></small></button>
+    <button id="khoi-phuc"><b>Khôi phục từ file</b><small>Thêm các khoản còn thiếu, không xoá khoản đang có</small></button>
+    <button id="tai-excel"><b>Tải ra Excel</b><small>Mọi khoản từ trước tới nay</small></button>
+   </div>
+   <div class="the hang-nut">
+    <button id="cap-nhat"><b>Kiểm tra bản mới</b><small id="ta-ban"></small></button>
+    <button id="dia-chi"><b>Nơi nhận bản mới</b><small id="ta-dia-chi"></small></button>
+    <button id="gui-loi"><b>Gửi lỗi</b><small>Gom thông tin máy và lỗi, không kèm số liệu chi tiêu</small></button>
+   </div>
+  </div>
+ </section>
+</main>
+
+<nav id="thanh" aria-label="Các mục">
+ <i id="gio"></i>
+ <button data-t="nha" aria-current="page"><svg><use href="#i-nha"/></svg><span>Trang chủ</span></button>
+ <button data-t="khoan"><svg><use href="#i-ds"/></svg><span>Các khoản</span></button>
+ <button id="them" aria-label="Ghi khoản mới"><svg><use href="#i-cong"/></svg></button>
+ <button data-t="ke"><svg><use href="#i-ke"/></svg><span>Thống kê</span></button>
+ <button data-t="cai"><svg><use href="#i-cai"/></svg><span>Cài đặt</span></button>
+</nav>
+
+<dialog id="d-ghi" aria-labelledby="ghi-ten"><form id="f-ghi" autocomplete="off">
+ <svg class="ngo" viewBox="0 0 120 52" aria-hidden="true"><path d="M8 52C6 34 8 14 14 6c3-4 7-3 10 1l14 14c14-4 30-4 44 0L96 7c3-4 7-5 10-1 6 8 8 28 6 46Z"/><g class="mat"><circle cx="40" cy="42" r="10"/><circle cx="80" cy="42" r="10"/></g><g class="con"><circle cx="42" cy="44" r="6"/><circle cx="78" cy="44" r="6"/></g></svg>
+ <div class="tua"><h2 id="ghi-ten">Ghi khoản mới</h2><button type="button" class="tron dong" aria-label="Đóng"><svg><use href="#i-x"/></svg></button></div>
+ <input id="o-ghi" class="lon" GO aria-label="Ghi khoản mới, ví dụ cà phê 35k" placeholder="cà phê 35k" enterkeyhint="done" maxlength="400">
+ <div id="nhanh" class="cuon"></div>
+ <div id="xem-truoc"></div>
+ <p class="loi" id="loi-ghi" role="alert" hidden></p>
+ <p class="nho" id="goi-y">Ghi bù: "hôm qua bún bò 45k". Tiền vào: "lương 15tr". Nhiều khoản: "cơm 35k, trà đá 5k".</p>
+ <button class="chinh" id="nut-ghi" disabled>Ghi</button>
+</form></dialog>
+
+<dialog id="d-sua" aria-labelledby="sua-ten"><form id="f-sua" autocomplete="off" novalidate>
+ <div class="tua"><h2 id="sua-ten">Sửa khoản này</h2><button type="button" class="tron dong" aria-label="Đóng"><svg><use href="#i-x"/></svg></button></div>
+ <div class="hai" id="s-loai"><button type="button" data-l="chi">Tiền ra</button><button type="button" data-l="thu">Tiền vào</button></div>
+ <label>Số tiền<input id="s-tien" class="lon" GO></label>
+ <label>Ghi chú<input id="s-ghichu" GO maxlength="200"></label>
+ <div id="s-nhom" class="chon" role="group" aria-label="Nhóm"></div>
+ <label>Ngày<input id="s-ngay" type="date"><span id="s-ten-ngay"></span></label>
+ <p class="loi" id="loi-sua" role="alert" hidden></p>
+ <div class="nut"><button type="button" id="s-xoa" class="vien">Xoá</button><button class="chinh">Lưu</button></div>
+</form></dialog>
+
+<dialog id="d-muc" aria-labelledby="muc-ten"><form id="f-muc" autocomplete="off">
+ <div class="tua"><h2 id="muc-ten">Mức chi và nhóm</h2><button type="button" class="tron dong" aria-label="Đóng"><svg><use href="#i-x"/></svg></button></div>
+ <label>Mức chi tối đa cả tháng<input id="c-chung" class="lon" GO placeholder="Để trống là không nhắc"></label>
+ <p class="nho">Nhóm và mức tối đa mỗi tháng</p>
+ <div id="c-nhom"></div>
+ <button type="button" id="c-them" class="vien">Thêm nhóm</button>
+ <p class="nho">Bỏ một nhóm thì các khoản cũ của nó chuyển sang "Khác", không mất.</p>
+ <p class="loi" id="loi-muc" role="alert" hidden></p>
+ <button class="chinh">Lưu</button>
+</form></dialog>
+
+<dialog id="d-dia" aria-labelledby="dia-ten"><form id="f-dia" autocomplete="off" novalidate>
+ <div class="tua"><h2 id="dia-ten">Nơi nhận bản mới</h2><button type="button" class="tron dong" aria-label="Đóng"><svg><use href="#i-x"/></svg></button></div>
+ <label>Địa chỉ<input id="o-dia" type="url" GO></label>
+ <p class="nho">Chỉ đổi khi Claude đưa địa chỉ khác. App chỉ nhận bản có đúng chữ ký của ông, nên dán nhầm cũng không cài phải bản lạ.</p>
+ <p class="loi" id="loi-dia" role="alert" hidden></p>
+ <button class="chinh">Lưu</button>
+</form></dialog>
+
+<div id="tin" role="status" hidden><span></span><button hidden></button></div>
+<!--GIA_LAP-->
+<script>
+/*JS*/
+</script>
+</body>
+</html>

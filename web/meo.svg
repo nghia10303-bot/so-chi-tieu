@@ -1,0 +1,28 @@
+<svg id="meo" viewBox="0 0 240 200" aria-hidden="true">
+ <defs><clipPath id="tron"><circle cx="120" cy="104" r="92"/></clipPath></defs>
+ <circle cx="120" cy="104" r="92" fill="#fff"/>
+ <g clip-path="url(#tron)">
+  <g id="nuoc"><g class="song"><path d="M-40 12q20-12 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0V230H-40Z" fill="#ffb485"/></g></g>
+  <g class="duoi"><path d="M168 190c34-4 44-30 30-50-8-12-22-6-18 6" fill="none" stroke="#17142c" stroke-width="15" stroke-linecap="round"/></g>
+  <g transform="translate(120 112) scale(.88) translate(-120 -104)"><g class="minh">
+   <path d="M66 204c-4-46 18-72 54-72s58 26 54 72Z" fill="#17142c"/>
+   <g class="dau-meo">
+    <path d="M60 98c-5-32-3-58 4-70 3-5 9-4 13 1l19 21c15-4 33-4 48 0l19-21c4-5 10-6 13-1 7 12 9 38 4 70 4 34-22 52-60 52s-64-18-60-52Z" fill="#17142c"/>
+    <path d="M71 42c1-5 4-5 7-1l9 11c-6 2-11 5-15 10-2-7-2-14-1-20Zm98 0c-1-5-4-5-7-1l-9 11c6 2 11 5 15 10 2-7 2-14 1-20Z" fill="#ffb485"/>
+    <g class="ria" stroke="#17142c" stroke-width="3" stroke-linecap="round" fill="none"><path d="M62 112 38 106M62 121l-25 3M178 112l24-6M178 121l25 3"/></g>
+    <g class="mat-mo">
+     <circle cx="95" cy="97" r="20" fill="#fff"/><circle cx="145" cy="97" r="20" fill="#fff"/>
+     <g class="con-nguoi"><circle cx="98" cy="98" r="13" fill="#17142c"/><circle cx="142" cy="98" r="13" fill="#17142c"/><circle cx="102" cy="93" r="4.500" fill="#fff"/><circle cx="146" cy="93" r="4.500" fill="#fff"/></g>
+    </g>
+    <path class="mat-nham" d="M78 98q17 14 34 0M128 98q17 14 34 0" fill="none" stroke="#fff" stroke-width="4.500" stroke-linecap="round"/>
+    <path d="M115 118h10l-5 6Z" fill="#ffb485" stroke="#ffb485" stroke-width="3" stroke-linejoin="round"/>
+    <g fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round">
+     <path class="m-vui" d="M108 128q6 8 12 0 6 8 12 0"/><path class="m-lo" d="M111 133q9-6 18 0"/><ellipse class="m-hoang" cx="120" cy="134" rx="6" ry="7"/>
+    </g>
+   </g>
+   <g class="xu"><circle cx="120" cy="164" r="13" fill="#ffb485"/><path d="M123.500 156v14.500M120 159h7M123.500 165.800a4 4 0 1 0-8 0 4 4 0 0 0 8 0Z" fill="none" stroke="#17142c" stroke-width="2.400" stroke-linecap="round"/></g>
+  </g></g>
+ </g>
+ <g class="mo-hoi" fill="#ffb485"><path d="M196 46c7 10 9 15 4 20s-13 0-12-7c.5-4 4-8 8-13Z"/><path d="M44 58c5 7 6 11 3 14s-9 0-8-5c0-3 2-5 5-9Z"/></g>
+ <g class="zzz" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M196 44h12l-12 14h12"/><path d="M216 18h9l-9 11h9"/></g>
+</svg>

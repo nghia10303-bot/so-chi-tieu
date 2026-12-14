@@ -1,0 +1,2 @@
+import http from 'node:http';import fs from 'node:fs';
+http.createServer((q,r)=>{const m=/^\/chu\/([a-z]+\.woff2)$/.exec(q.url);try{r.setHeader('cache-control','no-store');if(m){r.setHeader('content-type','font/woff2');r.end(fs.readFileSync('web/chu/'+m[1]))}else if(q.url==="/luong.js")r.end(fs.readFileSync("kiem-tra/luong.js"));else{r.setHeader('content-type','text/html; charset=utf-8');r.end(fs.readFileSync('build/thu.html'))}}catch{r.statusCode=404;r.end()}}).listen(4180,'127.0.0.1');

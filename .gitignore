@@ -1,0 +1,14 @@
+build/
+giao/
+dist/
+thu/
+src/
+test/
+.scratch/
+/package.json
+/serve.mjs
+/build.mjs
+*.p12
+*.pem
+mat-khau.txt
+.claude/
