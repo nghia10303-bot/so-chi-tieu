@@ -15,3 +15,7 @@ Cần có `../android-tools` (JDK 17 ở `jdk`, build-tools 36 ở `build-tools`
     node dong-apk.mjs                      đóng file cài, chỉ cần khi đổi phần Android
 
 Phông chữ Montserrat dùng giấy phép SIL OFL (`web/chu/OFL.txt`).
+
+Tải app: https://github.com/nghia10303-bot/so-chi-tieu/releases/latest/download/so-chi-tieu.apk
+
+File cài phải đăng ở mục Releases với đúng tên `so-chi-tieu.apk`. Đừng đưa link raw.githubusercontent.com: Chrome trên Android sẽ lưu thành file `.bin`, không cài được.
