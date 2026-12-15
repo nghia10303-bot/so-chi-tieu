@@ -1,8 +1,8 @@
-MEYCIQD1uzvPknIx9a3De+WcFhhd7G+ig5/vlsnZeKhso+6MhAIhAJx8Ru/CcbA/t6Xewm9JoLn8zfbKc24VeEheLSYbFioV
-so=1
+MEUCIQDYZdcKDZEM8o+/KkYcBa3EYaU1wCZ34n+zQ1PovtOugQIgLdSo+LLbXFpqU9/DYgSn2cviCNc9SR4mExkPZnGj9WI=
+so=2
 loi=1
 dai=74427
-tep=ban-1.html
-ma=3b307bfd3df4c90b1244d49d2a8eed9ffe5177c8377781c88373e983262d0f85
-ghiChu=
+tep=ban-2.html
+ma=fbbb96e9e200d51c4b31facbd8e0134b65aedf3fe478d7e4ab9c3895a54ddbc2
+ghiChu=Bản thử: kiểm tra app tự nhận cập nhật
 apk=
